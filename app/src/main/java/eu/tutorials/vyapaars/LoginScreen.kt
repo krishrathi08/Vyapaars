@@ -95,12 +95,21 @@ fun LoginScreen(navController: NavController) {
                 )
                 Spacer(modifier = Modifier.height(32.dp))
                 Button(
-                    onClick = { /* Sign in ka logic yahan daalein */ },
-                    modifier = Modifier.fillMaxWidth().height(50.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = Color.LightGray),
+                    onClick = {
+                        navController.navigate(Screen.Main.route) {
+                            // Login ke baad saari purani screens back stack se hata dein
+                            popUpTo(Screen.Login.route) {
+                                inclusive = true
+                            }
+                        }
+                    },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(50.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF4F46E5)), // Active color
                     shape = MaterialTheme.shapes.medium
                 ) {
-                    Text("Sign In", color = Color.DarkGray, fontSize = 16.sp)
+                    Text("Sign In", color = Color.White, fontSize = 16.sp)
                 }
             }
             Row(
@@ -127,4 +136,5 @@ fun LoginScreen(navController: NavController) {
         }
     }
 }
+
 

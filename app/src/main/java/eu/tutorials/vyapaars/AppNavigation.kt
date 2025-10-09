@@ -15,9 +15,14 @@ fun AppNavigation() {
         composable(route = Screen.Login.route) {
             LoginScreen(navController = navController)
         }
+        // MainScreen ke liye naya composable
+        composable(route = Screen.Main.route) {
+            MainScreen(navController = navController)
+        }
         composable(route = Screen.ResetPassword.route) {
             ResetPasswordScreen(navController = navController)
         }
+        // ... baaki saare composables
         composable(route = Screen.RegisterAccount.route) {
             RegisterAccountScreen(navController = navController)
         }
@@ -40,4 +45,3 @@ fun AppNavigation() {
         }
     }
 }
-

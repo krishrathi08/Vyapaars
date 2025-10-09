@@ -59,5 +59,6 @@ dependencies {
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
     implementation("androidx.compose.material:material-icons-extended:1.6.7")
+    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
 
 }
